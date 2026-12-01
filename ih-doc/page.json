@@ -11,6 +11,31 @@
         "key": "definitionsTitle",
         "blocks": [
           { "type": "text", "key": "overview" },
+          { "type": "h4", "key": "referencesTitle" },
+          {
+            "type": "list",
+            "items": [
+              { "key": "refAttributes" },
+              { "key": "refMeta" },
+              { "key": "refQuoted" },
+              { "key": "refSchemes" }
+            ]
+          },
+          { "type": "h4", "key": "searchTitle" },
+          { "type": "text", "key": "searchOrder" },
+          { "type": "h4", "key": "targetTitle" },
+          {
+            "type": "list",
+            "items": [
+              { "key": "targetRelative" },
+              { "key": "targetRoot" },
+              { "key": "targetPublicPath" },
+              { "key": "targetQuery" },
+              { "key": "targetAbove" },
+              { "key": "targetGenerated" },
+              { "key": "targetMap" }
+            ]
+          },
           { "type": "h4", "key": "requirementsTitle" },
           {
             "type": "list",
