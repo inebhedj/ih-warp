@@ -1,0 +1,21 @@
+# Changelog
+
+## 1.1.0
+
+### Check before upgrading
+
+- **Pages in subdirectories:** a relative reference is now resolved like the browser does it. `<img src="img/a.png">` in `en/index.html` is copied to `en/img/a.png`; version 1.0.2 copied it to `img/a.png`. If something else uses the old place, refer to it as `/img/a.png` or `../img/a.png`.
+- A reference with `#` or `?` as part of the file name must be percent encoded (`n%231.png`), as the browser requires it.
+
+### Added
+
+- Unquoted and single quoted attributes (so also minified HTML), `srcset`, `imagesrcset` and `poster`.
+- Query strings, fragments, percent encoding and HTML character references in the references.
+- `<base href>` and `output.publicPath` are taken into account.
+- Copied files are Webpack assets: the dev server serves them, and watch mode follows their changes.
+
+### Fixed
+
+- Nothing was copied from minified HTML, for example in production mode with Webpack 5.113.
+- `output.clean` removed the copied files.
+- Local files whose names start with `http` were skipped.

@@ -76,7 +76,7 @@
                 },
                 {
                   "small": true,
-                  "content": [{ "type": "code", "value": "string[]" }]
+                  "content": [{ "type": "code", "value": "string | string[]" }]
                 },
                 {
                   "small": true,
@@ -91,7 +91,7 @@
                 },
                 {
                   "small": true,
-                  "content": [{ "type": "code", "value": "string[]" }]
+                  "content": [{ "type": "code", "value": "string | string[]" }]
                 },
                 {
                   "small": true,
@@ -106,7 +106,7 @@
                 },
                 {
                   "small": true,
-                  "content": [{ "type": "code", "value": "string[]" }]
+                  "content": [{ "type": "code", "value": "string | string[]" }]
                 },
                 {
                   "small": true,

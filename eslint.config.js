@@ -1,31 +1,16 @@
-const { FlatCompat } = require('@eslint/eslintrc');
-const { configs } = require('eslint-plugin-prettier');
-const compat = new FlatCompat({
-  recommendedConfig: configs.recommended,
-});
+const js = require('@eslint/js');
+const globals = require('globals');
+const prettierRecommended = require('eslint-plugin-prettier/recommended');
 
 module.exports = [
+  js.configs.recommended,
+  prettierRecommended,
   {
-    files: ['**/*.js', '**/*.jsx', '**/*.ts', '**/*.tsx'],
+    files: ['**/*.js'],
     languageOptions: {
       ecmaVersion: 2022,
-      sourceType: 'module',
-      globals: {
-        browser: true,
-        es2021: true,
-        jest: true,
-        node: true,
-      },
-    },
-    rules: {
-      'prettier/prettier': 'error',
-    },
-  },
-  ...compat.extends(
-    'eslint:recommended',
-    'prettier',
-    'plugin:prettier/recommended',
-    'plugin:jest/recommended',
-    'plugin:jest/style',
-  ),
+      sourceType: 'commonjs',
+      globals: globals.node
+    }
+  }
 ];
