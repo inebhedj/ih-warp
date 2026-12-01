@@ -4,7 +4,10 @@
   "description": "IH Webpack Assets Replicator Plugin (ihWARP) - A webpack plugin for copying assets referenced in HTML files.",
   "main": "lib/ih-warp.js",
   "scripts": {
-    "publish:npm": "npm login && npm publish --access public"
+    "publish:npm": "npm login && npm publish --access public",
+    "test": "node --test",
+    "lint": "eslint .",
+    "prepublishOnly": "npm run lint && npm test"
   },
   "keywords": [
     "javascript",
@@ -36,16 +39,23 @@
     "npm": ">=10.8.2"
   },
   "files": [
-    "lib/ih-warp.js"
+    "lib/ih-warp.js",
+    "lib/html-tags.js",
+    "lib/entities.json"
   ],
   "peerDependencies": {
     "webpack": "^4.0.0 || ^5.0.0"
   },
   "devDependencies": {
+    "@eslint/js": "^9.39.5",
     "eslint": "^9.16.0",
     "eslint-config-prettier": "^9.1.0",
-    "eslint-plugin-jest": "^28.9.0",
     "eslint-plugin-prettier": "^5.2.1",
-    "prettier": "^3.4.1"
+    "globals": "^15.15.0",
+    "html-webpack-plugin": "^5.6.8",
+    "prettier": "^3.4.1",
+    "webpack": "^5.113.0",
+    "webpack-dev-server": "^5.2.7",
+    "webpack4": "npm:webpack@^4.47.0"
   }
 }

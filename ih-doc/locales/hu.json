@@ -7,11 +7,11 @@
   "keywords": "ihWARP, ihWarp, javascript, vanilla-javascript, vanilla-js, webpack, plugin, assets, copy, html, inebhedj",
   "overviewSection": "ihWarp áttekintés",
   "definitionsTitle": "definíciók",
-  "overview": "Webpack plugin a HTML-fájlokban hivatkozott erőforrások (assetek) másolásához. A plugin átvizsgálja a Webpack kimeneti assetjei között található HTML-fájlokat, kinyeri belőlük az erőforrás-hivatkozásokat (a src és href attribútumokból, a meta címkékből stb.), majd a hivatkozott fájlokat a megadott könyvtárakból (assetPaths) átmásolja a Webpack kimeneti könyvtárába. Bizonyos fájlok kizárhatók a feldolgozásból az exceptHTML (HTML-fájlok esetén) és az exceptAssets (asset-elérési utak esetén) beállítással. Ezenkívül, ha az asset fájl kiterjesztése szerepel a mapExtensions listában, a hozzá tartozó .map fájlt is átmásolja.",
+  "overview": "Webpack plugin a HTML-fájlokban hivatkozott fájlok másolásához. Átvizsgálja a Webpack assetek közötti HTML-fájlokat, összegyűjti a hivatkozásokat (a src, href, srcset és poster attribútumokat, valamint az og:image és twitter:image meta címkéket), megkeresi a fájlokat az assetPaths könyvtáraiban, és az output könyvtárba teszi őket, oda, ahol a böngésző keresi. Fájlok az exceptHTML (HTML-fájlok) és az exceptAssets (hivatkozások) beállítással zárhatók ki. Ha egy fájl kiterjesztése szerepel a mapExtensions listában, a .map fájlja is átmásolódik.",
   "requirementsTitle": "követelmények",
   "reqNode": "Node.js LTS (verzió: >=20.17.0 <21 || >=22 <23 || >=24 <25 || >=26 <27)",
   "reqNpm": "npm verzió >=10.8.2",
-  "reqWebpack": "Webpack >= 5 (kompatibilis Webpack 4-gyel is)",
+  "reqWebpack": "Webpack 4 vagy 5",
   "installTitle": "telepítés",
   "installHeading": "Telepítés (npm):",
   "usageTitle": "használat",
@@ -26,7 +26,7 @@
   "tableDescription": "leírás",
   "optAssetPaths": "Könyvtár(ak) tömbje, ahol az asset fájlokat keresi a plugin.",
   "optExceptHTML": "A feldolgozásból kizárandó HTML-fájlok relativ elérési útjainak tömbje (a kimeneti könyvtárhoz viszonyítva).",
-  "optExceptAssets": "A feldolgozásból kihagyandó asset-elérési utak vagy fájlnevek tömbje.",
+  "optExceptAssets": "A kihagyandó hivatkozások tömbje, ahogy a HTML-ben szerepelnek (a query string elhagyható). A puszta fájlnév nem zár ki könyvtárat is tartalmazó hivatkozást.",
   "optMapExtensions": "Azon fájlkiterjesztések tömbje, amelyekhez tartozó .map fájlok is átmásolásra kerülnek.",
   "optVerbose": "Részletes naplózást engedélyez a konzolon a Webpack build során."
 }

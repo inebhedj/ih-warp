@@ -7,11 +7,11 @@
   "keywords": "ihWARP, ihWarp, javascript, vanilla-javascript, vanilla-js, webpack, plugin, assets, copy, html, inebhedj",
   "overviewSection": "ihWarp overview",
   "definitionsTitle": "definitions",
-  "overview": "Webpack plugin for copying assets referenced in HTML files. This plugin scans through Webpack's output assets for HTML files, extracts asset references (from src, href, meta tags, etc.), and copies the referenced asset files from specified directories (assetPaths) into the Webpack output directory. Files can be excluded from processing via exceptHTML (for HTML files) and exceptAssets (for asset paths). Additionally, if the asset file's extension is listed in mapExtensions, a corresponding .map file will also be copied.",
+  "overview": "Webpack plugin for copying assets referenced in HTML files. It scans the HTML files among the Webpack assets, collects the references (the src, href, srcset and poster attributes and the og:image and twitter:image meta tags), finds the files in the assetPaths directories, and puts them into the output directory, where the browser looks for them. Files can be excluded with exceptHTML (HTML files) and exceptAssets (references). If the extension of a file is listed in mapExtensions, its .map file is copied too.",
   "requirementsTitle": "requirements",
   "reqNode": "Node.js LTS (version >=20.17.0 <21 || >=22 <23 || >=24 <25 || >=26 <27)",
   "reqNpm": "npm version >=10.8.2",
-  "reqWebpack": "Webpack >= 5 (compatible with Webpack 4)",
+  "reqWebpack": "Webpack 4 or 5",
   "installTitle": "installation",
   "installHeading": "Installation (npm):",
   "usageTitle": "usage",
@@ -26,7 +26,7 @@
   "tableDescription": "description",
   "optAssetPaths": "Array of directory/directories where the asset files are searched.",
   "optExceptHTML": "Array of HTML file paths (relative to output) to be excluded from processing.",
-  "optExceptAssets": "Array of asset paths or filenames to be omitted from processing.",
+  "optExceptAssets": "Array of references to be omitted, as they are written in the HTML (without the query string it is enough). A bare file name does not exclude a reference containing directories.",
   "optMapExtensions": "Array of file extensions for which associated .map files are copied.",
   "optVerbose": "Enables detailed logging output in the console during the Webpack build."
 }
