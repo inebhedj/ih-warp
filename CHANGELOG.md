@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.1.2
+
+### Fixed
+
+- Documentation: Webpack or Rspack has to be installed in the project, the plugin does not install it. The README states the required npm version.
+- Comments in the source name Rspack too, and the example in them uses the right package name.
+
 ## 1.1.1
 
 ### Fixed

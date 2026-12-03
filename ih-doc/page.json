@@ -54,13 +54,15 @@
             "numbered": false,
             "collapsible": false
           },
+          { "type": "text", "key": "installBundler" },
           { "type": "h4", "key": "usageTitle" },
           { "type": "h5", "key": "exampleHeading" },
           {
             "type": "code",
             "file": "examples/webpack.config.js",
             "lang": "javascript"
-          }
+          },
+          { "type": "text", "key": "rspackNote" }
         ]
       },
       { "type": "h2", "key": "configurationSection" },
