@@ -12,6 +12,8 @@
   "tags": [
     "webpack",
     "webpack-plugin",
+    "rspack",
+    "rspack-plugin",
     "assets",
     "html",
     "build-tools",
