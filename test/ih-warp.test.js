@@ -3,7 +3,10 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const os = require('node:os');
 const path = require('node:path');
-const webpack = require('webpack');
+// test/rspack.test.js runs these tests with Rspack.
+const webpack = process.env.IHWARP_RSPACK
+  ? require(process.env.IHWARP_RSPACK).rspack
+  : require('webpack');
 const ihWARP = require('../lib/ih-warp.js');
 
 const tempDirs = [];
@@ -95,7 +98,8 @@ async function build({
     compiler.run((error, result) => (error ? reject(error) : resolve(result)));
   });
   await new Promise((resolve) => compiler.close(resolve));
-  assert.deepEqual(stats.compilation.errors, []);
+  // Rspack gives an array like object, so it is copied into an array.
+  assert.deepEqual([...stats.compilation.errors], []);
 
   const outDir = path.join(root, 'out', 'site');
   return {

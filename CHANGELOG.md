@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.1.1
+
+### Fixed
+
+- Installing the plugin no longer installs `webpack`: it is an optional peer dependency now. A Webpack project has to list `webpack` among its own dependencies.
+
+### Added
+
+- Rspack 1 and 2 support. The plugin is used the same way as with Webpack.
+
 ## 1.1.0
 
 ### Check before upgrading
