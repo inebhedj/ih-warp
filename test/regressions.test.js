@@ -201,3 +201,37 @@ describe('copied HTML files', () => {
     assert.ok(!list(root).includes('deep.png'));
   });
 });
+
+describe('a relative assetPaths', () => {
+  const html = '<img src="a.png">';
+  const options = { assetPaths: ['assets'] };
+
+  // Runs the build as if the command was started in another directory.
+  async function buildFrom(directory, root) {
+    const cwd = process.cwd();
+    process.chdir(directory);
+    try {
+      return await build(root, html, { options });
+    } finally {
+      process.chdir(cwd);
+    }
+  }
+
+  it('is relative to the context', async () => {
+    const root = project({ 'src/assets/a.png': 'context' });
+    await buildFrom(project({}), root);
+    assert.equal(read(root, 'dist/a.png'), 'context');
+  });
+
+  it('still finds a directory of the current directory', async () => {
+    const root = project({});
+    await buildFrom(project({ 'assets/a.png': 'cwd' }), root);
+    assert.equal(read(root, 'dist/a.png'), 'cwd');
+  });
+
+  it('prefers the context to the current directory', async () => {
+    const root = project({ 'src/assets/a.png': 'context' });
+    await buildFrom(project({ 'assets/a.png': 'cwd' }), root);
+    assert.equal(read(root, 'dist/a.png'), 'context');
+  });
+});

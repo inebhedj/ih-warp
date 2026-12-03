@@ -41,7 +41,7 @@
   "tableType": "type",
   "tableDefault": "default",
   "tableDescription": "description",
-  "optAssetPaths": "Array of directory/directories where the asset files are searched.",
+  "optAssetPaths": "Array of directory/directories where the asset files are searched. A relative one is relative to the Webpack context; if a file is not found there, it is searched relative to the current directory too.",
   "optExceptHTML": "Array of HTML file paths (relative to output) to be excluded from processing.",
   "optExceptAssets": "Array of references to be omitted, as they are written in the HTML (the query string and the fragment may be left out). A bare file name does not exclude a reference containing directories.",
   "optMapExtensions": "Array of file extensions for which associated .map files are copied.",
