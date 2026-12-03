@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.1.3
+
+### Fixed
+
+- A relative `assetPaths` is relative to the Webpack `context` now, so the files are found also when the build is started from another directory. The current directory is still searched after it.
+
+### Check before upgrading
+
+- If a build is started from another directory, and a file of the same name exists both under the `context` and under the current directory, the one under the `context` is copied now.
+
 ## 1.1.2
 
 ### Fixed

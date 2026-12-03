@@ -41,7 +41,7 @@
   "tableType": "típus",
   "tableDefault": "alapérték",
   "tableDescription": "leírás",
-  "optAssetPaths": "Könyvtár(ak) tömbje, ahol az asset fájlokat keresi a plugin.",
+  "optAssetPaths": "Könyvtár(ak) tömbje, ahol az asset fájlokat keresi a plugin. A relatív útvonal a Webpack context könyvtárához képest értendő; ha a fájl ott nincs meg, az aktuális könyvtárhoz képest is megkeresi.",
   "optExceptHTML": "A feldolgozásból kizárandó HTML-fájlok relativ elérési útjainak tömbje (a kimeneti könyvtárhoz viszonyítva).",
   "optExceptAssets": "A kihagyandó hivatkozások tömbje, ahogy a HTML-ben szerepelnek (a query string és a fragment elhagyható). A puszta fájlnév nem zár ki könyvtárat is tartalmazó hivatkozást.",
   "optMapExtensions": "Azon fájlkiterjesztések tömbje, amelyekhez tartozó .map fájlok is átmásolásra kerülnek.",

@@ -66,7 +66,7 @@ With Rspack the plugin is used the same way, in `rspack.config.js`. Where this p
 
 ### Options
 
-- `assetPaths`: Array of directory/directories where the asset files are searched.
+- `assetPaths`: Array of directory/directories where the asset files are searched. A relative one is relative to the Webpack `context`; if a file is not found there, it is searched relative to the current directory too.
 - `exceptHTML`: Array of HTML file paths (relative) to be excluded.
 - `exceptAssets`: Array of references to be omitted. They must match the reference as it is written in the HTML (the query string and the fragment may be left out): `'img/a.png'` excludes `img/a.png?v=1`, but `'a.png'` does not.
 - `mapExtensions`: Array of file extensions for which associated .map files are copied. (default: ['.css', '.js'])
