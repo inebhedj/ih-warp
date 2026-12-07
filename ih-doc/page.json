@@ -62,7 +62,14 @@
             "file": "examples/webpack.config.js",
             "lang": "javascript"
           },
-          { "type": "text", "key": "rspackNote" }
+          { "type": "text", "key": "rspackNote" },
+          { "type": "h5", "key": "rsbuildExampleHeading" },
+          {
+            "type": "code",
+            "file": "examples/rsbuild.config.js",
+            "lang": "javascript"
+          },
+          { "type": "text", "key": "rsbuildNote" }
         ]
       },
       { "type": "h2", "key": "configurationSection" },

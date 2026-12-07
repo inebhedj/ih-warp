@@ -15,6 +15,7 @@
     "vanilla-js",
     "webpack",
     "rspack",
+    "rsbuild",
     "plugin",
     "assets",
     "copy",

@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.4
+
+### Fixed
+
+- Documentation: Rsbuild support (tested with `@rsbuild/core` 2.3.8, build and dev server).
+
 ## 1.1.3
 
 ### Fixed
