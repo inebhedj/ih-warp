@@ -10,39 +10,39 @@
         "type": "section-box",
         "key": "definitionsTitle",
         "blocks": [
-          { "type": "text", "key": "overview" },
+          { "type": "text", "file": "overview" },
           { "type": "h4", "key": "referencesTitle" },
           {
             "type": "list",
             "items": [
-              { "key": "refAttributes" },
-              { "key": "refMeta" },
-              { "key": "refQuoted" },
-              { "key": "refSchemes" }
+              { "file": "ref-attributes" },
+              { "file": "ref-meta" },
+              { "file": "ref-quoted" },
+              { "file": "ref-schemes" }
             ]
           },
           { "type": "h4", "key": "searchTitle" },
-          { "type": "text", "key": "searchOrder" },
+          { "type": "text", "file": "search-order" },
           { "type": "h4", "key": "targetTitle" },
           {
             "type": "list",
             "items": [
-              { "key": "targetRelative" },
-              { "key": "targetRoot" },
-              { "key": "targetPublicPath" },
-              { "key": "targetQuery" },
-              { "key": "targetAbove" },
-              { "key": "targetGenerated" },
-              { "key": "targetMap" }
+              { "file": "target-relative" },
+              { "file": "target-root" },
+              { "file": "target-public-path" },
+              { "file": "target-query" },
+              { "file": "target-above" },
+              { "file": "target-generated" },
+              { "file": "target-map" }
             ]
           },
           { "type": "h4", "key": "requirementsTitle" },
           {
             "type": "list",
             "items": [
-              { "key": "reqNode" },
-              { "key": "reqNpm" },
-              { "key": "reqWebpack" }
+              { "file": "req-node" },
+              { "file": "req-npm" },
+              { "file": "req-webpack" }
             ]
           },
           { "type": "h4", "key": "installTitle" },
@@ -54,7 +54,7 @@
             "numbered": false,
             "collapsible": false
           },
-          { "type": "text", "key": "installBundler" },
+          { "type": "text", "file": "install-bundler" },
           { "type": "h4", "key": "usageTitle" },
           { "type": "h5", "key": "exampleHeading" },
           {
@@ -62,14 +62,14 @@
             "file": "examples/webpack.config.js",
             "lang": "javascript"
           },
-          { "type": "text", "key": "rspackNote" },
+          { "type": "text", "file": "rspack-note" },
           { "type": "h5", "key": "rsbuildExampleHeading" },
           {
             "type": "code",
             "file": "examples/rsbuild.config.js",
             "lang": "javascript"
           },
-          { "type": "text", "key": "rsbuildNote" }
+          { "type": "text", "file": "rsbuild-note" }
         ]
       },
       { "type": "h2", "key": "configurationSection" },
@@ -91,7 +91,7 @@
               [
                 {
                   "th": true,
-                  "content": [{ "type": "text", "value": "assetPaths" }]
+                  "content": [{ "type": "code", "value": "assetPaths" }]
                 },
                 {
                   "small": true,
@@ -101,12 +101,12 @@
                   "small": true,
                   "content": [{ "type": "code", "value": "[]" }]
                 },
-                { "content": [{ "type": "text", "key": "optAssetPaths" }] }
+                { "content": [{ "type": "text", "file": "opt-asset-paths" }] }
               ],
               [
                 {
                   "th": true,
-                  "content": [{ "type": "text", "value": "exceptHTML" }]
+                  "content": [{ "type": "code", "value": "exceptHTML" }]
                 },
                 {
                   "small": true,
@@ -121,7 +121,7 @@
               [
                 {
                   "th": true,
-                  "content": [{ "type": "text", "value": "exceptAssets" }]
+                  "content": [{ "type": "code", "value": "exceptAssets" }]
                 },
                 {
                   "small": true,
@@ -136,7 +136,7 @@
               [
                 {
                   "th": true,
-                  "content": [{ "type": "text", "value": "mapExtensions" }]
+                  "content": [{ "type": "code", "value": "mapExtensions" }]
                 },
                 {
                   "small": true,
@@ -146,12 +146,14 @@
                   "small": true,
                   "content": [{ "type": "code", "value": "['.css', '.js']" }]
                 },
-                { "content": [{ "type": "text", "key": "optMapExtensions" }] }
+                {
+                  "content": [{ "type": "text", "file": "opt-map-extensions" }]
+                }
               ],
               [
                 {
                   "th": true,
-                  "content": [{ "type": "text", "value": "verbose" }]
+                  "content": [{ "type": "code", "value": "verbose" }]
                 },
                 {
                   "small": true,
